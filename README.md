@@ -77,7 +77,7 @@ UMC-301-Project/
 ## **Individual Contributions**
    Each folder contains a specific README.md file which explains the work done in the particular folder. Specific contributions have been listed below.
    ### a. Aayush Patil - Implemented the siamese network in pytorch for animal re-identification 
-   ### b. Bhanu Kumar - Contributed to the data preprocessing folder
+   ### b. Vansh dhar - Contributed to the data preprocessing folder
    ### c. Kanishk Aman - Contributed to data retrieval and langchain folder
-   ### d. Vansh Dhar - Contributed to the streamlit UI, training YOLO model and LLM integration
+   ### d. Karan singh - Contributed to the streamlit UI, training YOLO model and LLM integration
    ### e. Pinakin Choudhary - Implementation and Training of Siamese network. Integrated this as a separate tab in StreamLit.
